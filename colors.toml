@@ -9,7 +9,7 @@ mode = "dark"
 # VGA because luminance is green-weighted. Normals are pastelized so TTY pops;
 # accent stays pure for people who never hop to a VT.
 accent = "#FE0000"
-selection = "#3A0808"
+selection = "#660E0E"
 muted = "#9A7870"
 
 background = "#1A0808"
@@ -41,5 +41,6 @@ bright_red = "#FFA090"
 bright_yellow = "#FFF19E"
 bright_green = "#ACF7D2"
 bright_cyan = "#94EBEB"
-bright_blue = "#8AD4E8"
+bright_blue = "#9ABEFF"
 bright_magenta = "#FF9CB1"
+icon_mark = "#FF6A1C"

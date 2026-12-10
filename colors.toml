@@ -9,14 +9,14 @@ mode = "dark"
 # VGA because luminance is green-weighted. Normals are pastelized so TTY pops;
 # accent stays pure for people who never hop to a VT.
 accent = "#FE0000"
-selection = "#660E0E"
+selection = "#6B3A3A"
 muted = "#9A7870"
 
-background = "#1A0808"
-dark_background = "#120606"
+background = "#2F1919"
+dark_background = "#221313"
 # Lifted off crushed black so the blood tint actually reads on a real VT
-darker_background = "#140808"
-lighter_background = "#2A1010"
+darker_background = "#190D0D"
+lighter_background = "#4D2929"
 
 foreground = "#F5E8E0"
 dark_foreground = "#9A7870"
@@ -24,7 +24,7 @@ light_foreground = "#DCC8C0"
 bright_foreground = "#FFFFFF"
 
 hyprland_active_border = "rgba(FE0000ee) rgba(FF6A1Cee) 45deg"
-hyprland_inactive_border = "rgba(3A0808aa)"
+hyprland_inactive_border = "rgba(653636aa)"
 
 # ANSI normals — pastel blood / fire (TTY + terminal chrome). Not pure #FE0000.
 red = "#F38B94"

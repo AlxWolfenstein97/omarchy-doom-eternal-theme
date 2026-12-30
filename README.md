@@ -2,11 +2,12 @@
 
 Rip and Tear, until it is DONE! Mick Gordon's Metal Choir has yet to reach
 our hypr systems, cliamp some more. What if your desktop matched Eternal’s
-**blood red → hellfire orange** instead of 2016’s praetor green dual-accent?
-Same Hyprland border trick as Asphalt, HEV, Galuga, CS, Cyber Shadow, Doom 2016, Caged, KI, Rising, Stanley, SF6, T2D & USFIV —
-warmer void, louder crimson. Pure `#FE0000` stays on
-`accent` (Limine / borders); the ANSI row is pastelized so OmaVT / getty
-actually pops — different slots, not a plugin bug.
+**menu orange → lime** instead of 2016’s praetor green dual-accent?
+Same Hyprland border trick as Asphalt, HEV, Galuga, CS, Cyber Shadow, Doom 2016, Caged, KI, Rising, Stanley, SF6, T2D & USFIV.
+The colors are measured on screenshots of the game's own menus and HUD: the
+orange of the selected menu row, the lime of the headings, the HUD's armor
+green and health cyan, on a blood-dark background. Red stays for errors and
+the small stuff.
 
 Slayer theme for [Omarchy](https://omarchy.org/). Inspired by the look of
 *DOOM Eternal* — **not affiliated with id Software or Bethesda Softworks** (see
@@ -17,7 +18,7 @@ No Omarchy “DOOM Eternal” pack turned up. The closest hit was
 that’s **MF DOOM** (the rapper), not the game. Palette cues borrowed from
 Jacob Westall’s COSMIC
 [Rip And Tear Dark](https://cosmic-themes.org/?search=Rip+And+Tear)
-(`accent` / `bg_color` blood tint). Windows ExpoThemes wallpaper packs exist,
+(the blood-tinted background). Windows ExpoThemes wallpaper packs exist,
 but they’re logo-heavy and don’t port cleanly. Built from Steam store /
 library art and Wallhaven key art the same way as the rest of the series (see [More themes like this](#more-themes-like-this)).
 
@@ -53,11 +54,11 @@ Coming back to it later? Pick **Doom Eternal** in **Appearance > Theme**.
 **Appearance > Background**, or `omarchy theme bg next`.
 
 Each wallpaper but the last starts with a short intro clip: the picture
-brightens in from dark and drifts into place. The first one also has a slow
-loop. I'm mostly blind, so they look
-cool to me, but a well-sighted person might fairly call them trash. If that's
-you: swap in your own, or turn intros off with
-`omarchy theme bg intro disable`.
+brightens in from dark and settles into place. The first one also has a calm
+loop, where the picture stays still and embers drift up.
+I'm mostly blind, so they look cool to me, but a well-sighted person might
+fairly call them trash. If that's you: swap in your own, or turn intros off
+with `omarchy theme bg intro disable`.
 
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
@@ -132,9 +133,6 @@ Each plugin's README covers installing and removing it on its own.
 
 Someone else's plugin, gladly:
 
-- **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
-  that lets an AI agent switch themes, arrange windows and take screenshots,
-  which is how this theme gets checked and shot.
 
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
@@ -217,6 +215,32 @@ switch to the theme or to that wallpaper. The loop lives in
 `backgrounds/loops/<wallpaper-stem>.mp4` and plays after the intro (not on
 battery, with animations off, or in a virtual machine).
 
+### Where the colors come from
+
+The first version was a guess: pure red, because that's what you think of. The
+game's own menus and HUD say otherwise, so these are measured on screenshots:
+
+| Color | Where it's from |
+|-------|-----------------|
+| `accent`, `orange` `#EC932A` | The selected row in the menus (around `#DF932A`) |
+| `yellow` `#E8F659` | The lime of the menu headings; the second border color |
+| `green` `#65EAA0` | Armor in the default HUD |
+| `cyan` `#4FE3EE` | Health in the default HUD, between its lighter and darker parts |
+| `background` `#261111` | Blood-dark, from the first version |
+
+The rest is tuned to sit with those and stay readable.
+
+### The clips and wallpapers
+
+No health bars, scores or menus in any wallpaper: that's the rule for this
+whole series. Where each one is from is in the
+[credits](#credits--legal-ish).
+
+A small script of mine renders the clips. An intro ends on the exact
+wallpaper, so nothing jumps when it stops, and a loop starts and ends on it
+too. In the loop the picture itself never moves, only light does. Omarchy's own
+Catppuccin clips set the bar for calm.
+
 </details>
 
 ## Credits / legal-ish
@@ -226,8 +250,8 @@ battery, with animations off, or in a virtual machine).
   official key art, HUD-less Steam store screenshots). **Not affiliated with,
   endorsed by, or sponsored by id Software or Bethesda Softworks.** Just public
   pixels arranged into an Omarchy theme — no money, no official product.
-- Color cues from Jacob Westall’s COSMIC **Rip And Tear Dark** (pure-red
-  accent + blood-tinted background) — remapped into Omarchy `colors.toml`, not
+- Color cues from Jacob Westall’s COSMIC **Rip And Tear Dark** (the
+  blood-tinted background) — remapped into Omarchy `colors.toml`, not
   a port of the `.ron`.
 - Wallhaven IDs used for key art: `73k5ko` (crucible triumph), `mdwr99` (Khan
   Maykr), `5wr1m8` (Marauder axe battle), `3zlo63` (Ancient Gods), `zmovwg`

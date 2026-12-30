@@ -8,8 +8,8 @@ mode = "dark"
 # darker_background + the ANSI row (red/green/…); pure primaries read dim on
 # VGA because luminance is green-weighted. Normals are pastelized so TTY pops;
 # accent stays pure for people who never hop to a VT.
-accent = "#FE0000"
-selection = "#5A2A2A"
+accent = "#EC932A"
+selection = "#5C3518"
 muted = "#9A7870"
 
 background = "#261111"
@@ -23,24 +23,24 @@ dark_foreground = "#9A7870"
 light_foreground = "#DCC8C0"
 bright_foreground = "#FFFFFF"
 
-hyprland_active_border = "rgba(FE0000ee) rgba(FF6A1Cee) 45deg"
+hyprland_active_border = "rgba(EC932Aee) rgba(E8F659ee) 45deg"
 hyprland_inactive_border = "rgba(693030aa)"
 
 # ANSI normals — pastel blood / fire (TTY + terminal chrome). Not pure #FE0000.
 red = "#F97B86"
-yellow = "#FBE48C"
-orange = "#FF6A1C"
-green = "#8EE5AC"
-cyan = "#7FD7E1"
+yellow = "#E8F659"
+orange = "#EC932A"
+green = "#65EAA0"
+cyan = "#4FE3EE"
 blue = "#7AA8FC"
 magenta = "#F799B9"
 brown = "#8A5040"
 
 # Brights — keep the Rip-and-Tear coral/mint glow
 bright_red = "#FAA799"
-bright_yellow = "#FCF1AF"
-bright_green = "#B0F0D0"
-bright_cyan = "#9FE9E9"
+bright_yellow = "#F2FB9A"
+bright_green = "#9BF5C4"
+bright_cyan = "#8FF0F6"
 bright_blue = "#9EC0FD"
 bright_magenta = "#FAB6C5"
-icon_mark = "#FF6A1C"
+icon_mark = "#E8F659"

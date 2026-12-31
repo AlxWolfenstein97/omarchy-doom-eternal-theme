@@ -64,6 +64,7 @@ Coming back to it later? Pick **Doom Eternal** in **Appearance > Theme**.
 | 6 | Plasma fire in a dark corridor |
 | 7 | The Ancient Gods: two armies clash |
 | 8 | Mars, shot through to the core |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark in green armor, torn down the middle |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: a burning tear
